@@ -1,2 +1,2 @@
 # Bert_Finetuning
-Finetuning BERT Architecture on IMDB dataset
+Finetuning BERT Architecture for detecting phishing URL
